@@ -1,0 +1,34 @@
+# Interface utilisateur
+streamlit==1.32.0
+
+# Manipulation de données
+pandas==2.2.0
+numpy==1.26.3
+
+# Lecture de fichiers
+PyPDF2==3.0.1            # Extraction PDF (basique)
+pdfplumber==0.11.0       # Extraction PDF (avancée)
+tabula-py==2.9.0         # Extraction de tableaux PDF
+
+# Base de données
+sqlalchemy==2.0.25
+
+# Machine Learning
+scikit-learn==1.4.0
+
+# Visualisation
+matplotlib==3.8.2
+seaborn==0.13.2
+plotly==5.18.0           # Graphiques interactifs pour Streamlit
+
+# Utilitaires
+python-dotenv==1.0.1     # Gestion des variables d'environnement
+tqdm==4.66.1             # Barres de progression
+
+# Traitement de PDF
+camelot-py[cv]
+opencv-python
+typing
+Pillow
+pytesseract
+pdfplumber

@@ -1,0 +1,1 @@
+"""Module d'utilitaires et de configuration."""
